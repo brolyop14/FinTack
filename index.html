@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinTrack Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+rel="stylesheet"
+/>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>💰 FinTrack Pro</h1>
+
+<div class="header-right">
+<button id="themeToggle">
+<i class="fa-solid fa-moon"></i>
+</button>
+</div>
+</header>
+
+<div class="profile-card">
+<h3>Profile Settings</h3>
+
+<input
+type="text"
+id="username"
+placeholder="Enter Name"
+/>
+
+<select id="currency">
+<option value="₹">INR ₹</option>
+<option value="$">USD $</option>
+<option value="€">EUR €</option>
+<option value="£">GBP £</option>
+<option value="¥">JPY ¥</option>
+</select>
+
+<button id="saveProfile">
+Save Profile
+</button>
+</div>
+
+<div class="summary">
+
+<div class="card balance">
+<h3>Balance</h3>
+<p id="balance">₹0</p>
+</div>
+
+<div class="card income">
+<h3>Income</h3>
+<p id="income">₹0</p>
+</div>
+
+<div class="card expense">
+<h3>Expense</h3>
+<p id="expense">₹0</p>
+</div>
+
+</div>
+
+<div class="form-card">
+
+<h2>Add Transaction</h2>
+
+<input
+type="text"
+id="title"
+placeholder="Transaction Name"
+/>
+
+<input
+type="number"
+id="amount"
+placeholder="Amount"
+/>
+
+<select id="type">
+<option value="income">Income</option>
+<option value="expense">Expense</option>
+</select>
+
+<button id="addBtn">
+Add Transaction
+</button>
+
+</div>
+
+<div class="filters">
+
+<button data-filter="all">All</button>
+<button data-filter="income">Income</button>
+<button data-filter="expense">Expense</button>
+
+</div>
+
+<ul id="transactionList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
