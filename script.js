@@ -1,3 +1,11 @@
+if (
+  localStorage.getItem("loggedIn") !==
+  "true"
+) {
+  window.location.href =
+    "login.html";
+}
+
 const balance = document.getElementById("balance");
 const income = document.getElementById("income");
 const expense = document.getElementById("expense");
